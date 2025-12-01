@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Whollyn — Fun, Wholesome Cashews</title>
+<style>
+    /* Reset & base */
+    body, html {margin:0; padding:0; font-family: 'Segoe UI', Arial, sans-serif; background:#fffbe6;}
+    a {text-decoration:none; color:inherit;}
+    h1,h2,h3 {margin:0; padding:0;}
+    p {margin:10px 0;}
+    /* Header / Hero */
+    header {background:#ffb347; color:#fff; padding:50px 20px; text-align:center;}
+    header h1 {font-size:3rem; margin-bottom:10px;}
+    header p {font-size:1.2rem; max-width:600px; margin:auto;}
+    /* Navigation */
+    nav {background:#fff3e6; display:flex; justify-content:center; gap:20px; padding:15px 0; font-weight:bold;}
+    nav a:hover {color:#ff6f61;}
+    /* Container */
+    .container {max-width:1000px; margin:auto; padding:20px;}
+    /* About Section */
+    #about {background:#fff3e6; padding:30px; border-radius:10px; margin-bottom:30px;}
+    /* Products Section */
+    #products h2 {text-align:center; margin-bottom:20px;}
+    .products {display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:20px;}
+    .product-card {background:#fff; border-radius:15px; padding:15px; text-align:center; box-shadow:0 4px 8px rgba(0,0,0,0.1);}
+    .product-card img {max-width:100%; border-radius:10px;}
+    .product-card button {background:#ff6f61; color:white; border:none; padding:10px 15px; margin-top:10px; cursor:pointer; border-radius:8px; font-weight:bold;}
+    /* Contact Section */
+    #contact {background:#fff3e6; padding:30px; border-radius:10px; margin-top:30px; text-align:center;}
+    #contact a {color:#ff6f61; font-weight:bold;}
+    /* Footer */
+    footer {background:#ffb347; color:white; text-align:center; padding:15px; margin-top:30px;}
+    /* Responsive */
+    @media(max-width:600px){.products{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<header>
+    <h1>Whollyn</h1>
+    <p>Cute, fun, wholesome cashews for joyful snacking! Join the Whollyn Family and taste the love in every nut.</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#products">Flavours</a>
+    <a href="#contact">Where to Buy</a>
+</nav>
+
+<div class="container">
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Whollyn</h2>
+        <p>We’re the 90s & 00s kids — cheerful, bold, and full of love — on a mission to make the humble cashew shine like the star it truly is. Whollyn isn’t just a snack brand. It’s joy. It’s companionship. It’s a family. Inspired by the word “Whole”, Whollyn carries the feeling of being complete, wholesome, and connected. From premium nut quality to adorable packaging, every detail is crafted with heart.</p>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products">
+        <h2>Our Flavours</h2>
+        <div class="products">
+            <div class="product-card">
+                <img src="https://via.placeholder.com/250x200.png?text=Classic+Glazed" alt="Classic Glazed">
+                <h3>⭐ Classic Glazed</h3>
+                <p>Lightly sweet, perfectly crunchy — the kind of simple joy that never gets old.</p>
+                <p><i>Ingredients:</i> Sugar, cashews, salt</p>
+                <button onclick="window.location.href='https://wa.me/601135255258?text=I+want+to+order+Classic+Glazed'">Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/250x200.png?text=Asian+Spicy" alt="Asian Spicy">
+                <h3>🔥 Asian Spicy</h3>
+                <p>A fiery kick of Asian-style chilli with a hint of sweetness — perfect balance of spicy, sweet, and crunchy.</p>
+                <p><i>Ingredients:</i> Spicy chilli, sugar, cashews, tapioca starch</p>
+                <button onclick="window.location.href='https://wa.me/601135255258?text=I+want+to+order+Asian+Spicy'">Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/250x200.png?text=Roasted+Honey" alt="Roasted Honey">
+                <h3>🍯 Roasted Honey</h3>
+                <p>Lightly coated in honey, roasted to golden crunch, with a delicate savoury touch.</p>
+                <p><i>Ingredients:</i> Cashews, tapioca starch, salt, honey</p>
+                <button onclick="window.location.href='https://wa.me/601135255258?text=I+want+to+order+Roasted+Honey'">Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/250x200.png?text=Pistachio+Blend" alt="Pistachio Blend">
+                <h3>💚 Pistachio Blend</h3>
+                <p>Our cashews meet pistachios for a nutty duo that’s earthy, hearty, and uniquely Whollyn.</p>
+                <p><i>Ingredients:</i> Cashews, pistachio, tapioca starch, salt</p>
+                <button onclick="window.location.href='https://wa.me/601135255258?text=I+want+to+order+Pistachio+Blend'">Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/250x200.png?text=Salted+%26+Pepper" alt="Salted & Pepper">
+                <h3>🧂 Salted & Pepper</h3>
+                <p>Clean, savoury crunch with freshly cracked pepper — simple but full of personality.</p>
+                <p><i>Ingredients:</i> Cashews, salt, pepper, tapioca starch</p>
+                <button onclick="window.location.href='https://wa.me/601135255258?text=I+want+to+order+Salted+%26+Pepper'">Order Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Where to Buy / Contact Us</h2>
+        <p>📱 WhatsApp: <a href="https://wa.me/601135255258">011-3525 5258</a></p>
+        <p>📷 Instagram: <a href="https://instagram.com/whollyn.co" target="_blank">@whollyn.co</a></p>
+        <p>Click “Order Now” on any flavour above to send us a WhatsApp message.</p>
+    </section>
+</div>
+
+<footer>
+    &copy; 2025 Whollyn. All Rights Reserved.
+</footer>
+</body>
+</html>
